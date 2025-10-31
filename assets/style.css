@@ -1,0 +1,21 @@
+.hot-news .card-body {
+  background-color: #F9F7F7;
+}
+.hot-news .card img {
+  object-fit: cover;
+}
+
+.hot-news .card {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.hot-news .card-body h5 {
+  font-size: 17px;
+  font-weight: 600;
+}
+
+.hot-news .card,
+.hot-news .card img {
+  border-radius: 0 !important;
+}

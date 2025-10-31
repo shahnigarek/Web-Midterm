@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Architecture</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+
+<body>
+
+
+    <header class="header text-white py-3" style="background: #313131; position: relative;">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-3 d-flex gap-4 " style="margin-left: 20px;">
+                    <a href="midterm.html">
+                        <img src="assets/images/logo.png" alt="Logo" class="logo" style="height: 32px;">
+                    </a>
+                    <a href="midterm.html" class="text-white text-decoration-none fw-bold d-none d-lg-block"
+                        style="font-size: 1.4rem;">
+                        Architect
+                    </a>
+                </div>
+
+                <nav class="col-lg-7 d-none d-lg-flex justify-content-cente align-items-center">
+                    <ul class="nav-list list-unstyled mb-0 d-flex gap-4 align-items-center">
+                        <li><a href="#" class="text-decoration-none"
+                                style="color: #FF0000; font-weight: 700; font-size: 22px;">hover</a></li>
+                        <li><a href="#" class="text-decoration-none" style="color: #14B9D5; font-size: 15px;">HOME</a>
+                        </li>
+                        <li><a href="#" class="text-white text-decoration-none" style="font-size: 15px;">ARCHITECTURE
+                                DESIGN</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" style="font-size: 15px;">STRANGE
+                                BUILDINGS</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" style="font-size: 15px;">MAGAZINE</a>
+                        </li>
+                        <li><a href="#" class="text-white text-decoration-none" style="font-size: 15px;">BLOG</a></li>
+                        <li><a href="#" class="text-white text-decoration-none" style="font-size: 15px;">NEWS</a></li>
+                    </ul>
+                </nav>
+
+                <div class="col-lg-2 d-flex justify-content-end align-items-center">
+                    <a href="#" class="search-icon d-flex align-items-center justify-content-center text-white"
+                        style="background: #000000; width: 80px; height: 90px; position: absolute; right: 0; top: 50%; transform: translateY(-50%); text-decoration: none;">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+
+    <section class="header2 position-relative"
+        style="background: url('assets/images/headerbackground.png') center/cover no-repeat; min-height: 100vh; display: flex; align-items: center;">
+        <div class="container text-center text-white">
+            <h1 class="display-7 fw-bold mb-5">
+                THE LATEST NEWS ON DESIGN & ARCHITECTURE
+            </h1>
+            <div class="d-flex justify-content-center gap-4 flex-wrap ">
+                <a href="#" class="btn btn-success btn-lg px-4"
+                    style="background-color:yellowgreen;border: none;height: 55px;">Subscribe Now</a>
+                <a href="#" class="btn btn-info btn-lg px-4 text-white"
+                    style="background-color: #14B9D5;border: none;height: 55px;">Best Articles</a>
+            </div>
+        </div>
+    </section>
+    <section style="padding: 60px 0; background-color: #f8f9fa;">
+        <div style="max-width: 1200px; margin: 0 auto; text-align: center;">
+            <h2 style="color: #18B4CF; font-size: 24px; font-weight: bold; margin-bottom: 40px;">
+                MOST POPULAR POSTS
+            </h2>
+
+            <div style="
+      column-count: 3;
+      column-gap: 25px;
+    ">
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post1.jpg" alt="" style="width: 100%; height: 240px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Vanglo House By LWPAC in
+                            Canada</h5>
+                    </div>
+                </div>
+
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post2.jpg" alt="" style="width: 100%; height: 240px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Royal Blossom Hotel & Spa
+                            in USA</h5>
+                    </div>
+                </div>
+
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post3.jpg" alt="" style="width: 100%; height: 420px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Sunrise Expanse Hotel in
+                            USA</h5>
+                    </div>
+                </div>
+
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post4.jpg" alt="" style="width: 100%; height: 280px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Sunset Shack Hotel in
+                            Spain</h5>
+                    </div>
+                </div>
+
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post5.jpg" alt="" style="width: 100%; height: 350px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Stargaze Resort & Spa in
+                            USA</h5>
+                    </div>
+                </div>
+
+                <div style="
+        break-inside: avoid;
+        margin-bottom: 25px;
+        background: white;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        border-radius: 4px;
+        overflow: hidden;
+      ">
+                    <img src="assets/images/post6.jpg" alt="" style="width: 100%; height: 380px; object-fit: cover;">
+                    <div style="padding: 15px;">
+                        <h5 style="font-size: 18px; font-weight: 700; margin: 0; color: #333;">Glorious Expanse Hotel in
+                            France</h5>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="clients  text-white" style="background: url('assets/images/layer4.png') center/cover no-repeat; 
+         height: 560px; 
+         display: flex; 
+         align-items: center;">
+        <div class="container text-center" style="margin-bottom: 4rem;">
+            <h2 class="" style="margin-bottom: 6rem;font-size: 32px;">OUR MOST POPULAR CLIENTS</h2>
+            <div class="cyan-line" style="  width: 60px;
+      height: 3px;
+      background: #00d1ff;          
+      margin: 1.5rem auto 0;   "></div>
+
+            <div style="
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;        
+      gap: 40px;margin-top: 5rem;            
+    ">
+                <div style="flex: 0 1 150px;">
+                    <img src="assets/images/nationalpost.png" alt="Client 1"
+                        style="width: 100%; height: 60px; object-fit: contain;">
+                </div>
+                <div style="flex: 0 1 150px;">
+                    <img src="assets/images/dryme.png" alt="Client 2"
+                        style="width: 100%; height: 60px; object-fit: contain;">
+                </div>
+                <div style="flex: 0 1 150px;">
+                    <img src="assets/images/househome.png" alt="Client 3"
+                        style="width: 100%; height: 60px; object-fit: contain;">
+                </div>
+                <div style="flex: 0 1 150px;">
+                    <img src="assets/images/journy.png" alt="Client 4"
+                        style="width: 100%; height: 60px; object-fit: contain;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="top-rated py-5">
+
+        <h2 class="text-center mb-5" style="font-size:27px; color:#18B4CF; font-weight:700;">
+            TOP RATED
+        </h2>
+
+        <div class="d-flex gap-0" style="height: 159.85px;width: 271px;">
+            <img src="assets/images/top1.jpg" class="flex-fill" alt="top1">
+            <img src="assets/images/top2.jpg" class="flex-fill " alt="top2">
+            <img src="assets/images/top3.jpg" class="flex-fill " alt="top3">
+            <img src="assets/images/top4.jpg" class="flex-fill " alt="top4">
+            <img src="assets/images/top5.jpg" class="flex-fill " alt="top5">
+            <img src="assets/images/top6.jpg" class="flex-fill " alt="top6">
+        </div>
+
+
+    </section>
+    <section class="hot-news py-5">
+        <div class="container">
+
+            <h2 class="text-center mb-5" style="font-size:27px; color:#18B4CF; font-weight:700;">
+                HOT NEWS
+            </h2>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+
+                <div class="card border-0 shadow-sm d-flex flex-row" style="width:857px; height:259px;">
+                    <img src="assets/images/hot1.png" style="width:483px; height:259px; object-fit:cover;" alt="">
+                    <div class="card-body d-flex flex-column justify-content-center p-3 text-center">
+                        <h5 class="card-title mb-2" style="font-size: 18px;font-weight: 700;">Prophecy Hotel & Spa in
+                            Emirate</h5>
+                        <p class="card-text text-muted small" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:277px; height:258px;">
+                    <img src="assets/images/hot2.png" style="width:277px; height:200px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body p-2 text-center">
+                        <h5 class="card-title" style="font-size: 18px;font-weight: 700;">Nebula Hotel in Spain</h5>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:554px; height:418px;">
+                    <img src="assets/images/hot3.png" style="width:554px; height:300px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body text-end">
+                        <h5 class="card-title " style="font-size: 18px;font-weight: 700;">Western Pyramid Resort in
+                            Egypt</h5>
+                        <p class="card-text text-muted" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:554px; height:418px;">
+                    <img src="assets/images/hot4.png" style="width:554px; height:300px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body text-end">
+                        <h5 class="card-title" style="font-size: 18px;font-weight: 700;">Grand Meadows Resort in
+                            Maldives</h5>
+                        <p class="card-text text-muted" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:554px; height:418px;">
+                    <img src="assets/images/hot5.png" style="width:554px; height:300px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body text-end">
+                        <h5 class="card-title" style="font-size: 18px;font-weight: 700;">Wanderlust Resort in Tenerife
+                        </h5>
+                        <p class="card-text text-muted" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:554px; height:418px;">
+                    <img src="assets/images/hot6.png" style="width:554px; height:300px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body text-end">
+                        <h5 class="card-title" style="font-size: 18px;font-weight: 700;">Twin Sanctuary Hotel in Great
+                            Britain</h5>
+                        <p class="card-text text-muted" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor </p>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm" style="width:277px; height:258px;">
+                    <img src="assets/images/hot7.png" style="width:277px; height:200px; object-fit:cover;"
+                        class="card-img-top" alt="">
+                    <div class="card-body p-2 text-center">
+                        <h5 class="card-title" style="font-size: 18px;font-weight: 700;">Prism Hotel in Ireland</h5>
+                    </div>
+                </div>
+
+                <div class="card border-0 shadow-sm d-flex flex-row" style="width:857px; height:259px;">
+                    <img src="assets/images/hot8.png" style="width:483px; height:259px; object-fit:cover;" alt="">
+                    <div class="card-body d-flex flex-column justify-content-center p-3 text-center">
+                        <h5 class="card-title mb-2" style="font-size: 18px;font-weight: 700;">King's Shroud Resort in
+                            Spain</h5>
+                        <p class="card-text text-muted small" style="font-size: 14px;font-weight: 600;">
+                            Amazing Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks,
+                            concrete, or sometimes sand and soil and It is a great way to decorate your outdoor. Amazing
+                            Gabion Ideas for Outdoors A Gabion is a cage box or cylinder filled with rocks, concrete, or
+                            sometimes sand and soil and It is a great way to decorate your outdoor </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="py-3" style="background-color: #000;">
+        <div class="container d-flex flex-wrap justify-content-between align-items-center" style="margin-left: 160px;">
+
+            <p class="mb-0 text-white " style="font-size: 13px ;">
+                All Rights Reserved © 2014 <strong>architect.com</strong> - Interior Design & Architecture Magazine
+            </p>
+
+            <div class="d-flex align-items-center gap-3" style="margin-right: 130px;">
+                <img src="assets/images/footlogo.png" alt="Logo 1" style="height:24px; width:auto;">
+                <img src="assets/images/lioit.png" alt="Logo 2" style="height:24px; width:auto;">
+            </div>
+
+        </div>
+    </footer>
+
+
+
+</body>
+
+</html>
